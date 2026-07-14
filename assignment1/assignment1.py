@@ -31,6 +31,8 @@ def calc(num1, num2, operation='multiply'):
         
         elif operation == 'power':
             return num1 ** num2
+        else:
+            return "Try one of the 7 correct options."
         
     except ZeroDivisionError:
         return "You can't divide by 0!"
@@ -123,37 +125,7 @@ def hangman(secret, guess):
         else:
             answer = answer + "_"
     return answer
-
-# # Q10
-# def pig_latin(string):
-#     def pig_latin_word(string): 
-#         vowels = ["a", "e", "i", "o", "u"]
-#         answer = ""
-#         add_vowel = "ay"
-#         if string[0] in vowels:
-#             answer = string + add_vowel
-#             return answer
-#         else:
-#             counter = 0
-#             # for letter in string:
-#             #     if letter not in vowels:
-#             #         counter += 1
-#             #     # else:
-#             #         # break
-#             #     if letter in vowels:
-#             #         break
             
-#             for i, letter in enumerate(string):
-#                 if letter == "q" and string[i + 1] == "u":
-#                     counter += 2
-#                 elif letter in vowels:
-#                     break
-#                 else: 
-#                     counter += 1
-#             answer = string[counter:] + string[:counter] + add_vowel
-#             return answer
-        
-        
 # Q10
 def pig_latin(string):
     # pig_latin_word is a reusable function that allows me to work on a single word or several words in a sentence.
@@ -175,8 +147,6 @@ def pig_latin(string):
                     counter += 1
             answer = string[counter:] + string[:counter] + add_vowel
             return answer
-    
-    
     words = string.split()
     answer_list = []
     for word in words:
